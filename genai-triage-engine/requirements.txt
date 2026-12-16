@@ -1,0 +1,10 @@
+pandas
+plotly
+openai
+wordcloud
+seaborn
+matplotlib
+numpy
+scikit-learn
+sentence-transformers
+umap-learn

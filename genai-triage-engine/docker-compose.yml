@@ -1,0 +1,6 @@
+services:
+  web:
+    image: my-web-app
+    ports:
+      - "80:80"
+    
